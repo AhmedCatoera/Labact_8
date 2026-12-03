@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "298844874255",
+    "project_id": "room-activity",
+    "storage_bucket": "room-activity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298844874255:android:9f7e0731ff92140141657a",
+        "android_client_info": {
+          "package_name": "com.example.catoera_navigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxUCvlBd3zNUMYt3M5AfEzaibWAEzA5to"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298844874255:android:9dd4dad3418154d141657a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxUCvlBd3zNUMYt3M5AfEzaibWAEzA5to"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
