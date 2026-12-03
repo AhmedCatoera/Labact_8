@@ -47,28 +47,28 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyD4cjcxzuRD8L0UN-ID0YaUCMXbRvfWrkg',
-    appId: '1:569665263292:web:9c42f83eb0e0a7c15062b9',
-    messagingSenderId: '569665263292',
-    projectId: 'my-room-activity',
-    authDomain: 'my-room-activity.firebaseapp.com',
-    storageBucket: 'my-room-activity.firebasestorage.app',
+    apiKey: 'AIzaSyDNB80y1FyHKWOJ6xFQMXhPD1MIPwJ45Ys',
+    appId: '1:298844874255:web:e0b65b1a3dbe73e441657a',
+    messagingSenderId: '298844874255',
+    projectId: 'room-activity',
+    authDomain: 'room-activity.firebaseapp.com',
+    storageBucket: 'room-activity.firebasestorage.app',
+    measurementId: 'G-YJR89XR5RJ',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBN0fpQb3D9SvdbIy-tuJzIhHP4OpPMWmw',
-    appId: '1:569665263292:android:2db4242e2681afc85062b9',
-    messagingSenderId: '569665263292',
-    projectId: 'my-room-activity',
-    storageBucket: 'my-room-activity.firebasestorage.app',
+    apiKey: 'AIzaSyDxUCvlBd3zNUMYt3M5AfEzaibWAEzA5to',
+    appId: '1:298844874255:android:9dd4dad3418154d141657a',
+    messagingSenderId: '298844874255',
+    projectId: 'room-activity',
+    storageBucket: 'room-activity.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB7zImv6AlvSeiZdB2iJhJA6FiuYCAwJ-c',
-    appId: '1:569665263292:ios:e8fc7c874115f17f5062b9',
-    messagingSenderId: '569665263292',
-    projectId: 'my-room-activity',
-    storageBucket: 'my-room-activity.firebasestorage.app',
-    iosBundleId: 'com.example.catoeraNavigationApp',
+    apiKey: 'AIzaSyDsSTPqBc2vyVs3FTt3cdnzWRfeAKqxP7A',
+    appId: '1:298844874255:ios:118a3035b38a98dd41657a',
+    messagingSenderId: '298844874255',
+    projectId: 'room-activity',
+    storageBucket: 'room-activity.firebasestorage.app',
+    iosBundleId: 'com.example.flutterApp',
   );
 }
